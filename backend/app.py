@@ -38,7 +38,8 @@ log = logging.getLogger("netsniff")
 FRONTEND_DIR = os.path.join(os.path.dirname(__file__), "..", "frontend")
 
 app = Flask(__name__, static_folder=None)
-app.config["SECRET_KEY"] = "netsniff_v31_2024"
+# secret should be provided via environment variable in production
+app.config["SECRET_KEY"] = os.environ.get("NETSNIFF_SECRET", "netsniff_v31_2024")
 
 CORS(app, resources={r"/api/*": {"origins": "*"}})
 
