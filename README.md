@@ -75,5 +75,3 @@ See `backend/api/routes.py` for the full list.
 - Database file size depends on traffic volume; check `netsniff.db` after running to measure storage used.
 
 ---
-
-If you want, I can add a short `docker-compose` or sample `.env` next.
